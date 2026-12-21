@@ -7,11 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
-### Fixed
+## [1.1.0] - 2026-12-21
 
-- **The README cloned `template-gitmessage`**, the repository's old name.
-- **The subject is lowercase.** The tip to capitalize it contradicted its own examples
-  (`feat: add…`).
+### Added
+
+- Documentation structure adopted from `project-starter-template-en`:
+  `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `SECURITY.md`, `CHANGELOG.md`,
+  `.editorconfig`, `.gitignore`, issue/PR templates, and a `docs/` folder.
 
 ### Changed
 
@@ -23,11 +25,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 - **The `wip` and `hack` types.** They are not Conventional Commits types and leave
   half-finished commits in the history.
 
-### Added
+### Fixed
 
-- Documentation structure adopted from `project-starter-template-en`:
-  `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `SECURITY.md`, `CHANGELOG.md`,
-  `.editorconfig`, `.gitignore`, issue/PR templates, and a `docs/` folder.
+- **The README cloned `template-gitmessage`**, the repository's old name.
+- **The subject is lowercase.** The tip to capitalize it contradicted its own examples
+  (`feat: add…`).
 
 ## [1.0.0] - 2026-07-01
 
@@ -40,6 +42,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 <!--
 Version comparison links:
-[Unreleased]: https://github.com/brayandiazc/gitmessage-template-en/compare/v1.0.0...HEAD
+[Unreleased]: https://github.com/brayandiazc/gitmessage-template-en/compare/v1.1.0...HEAD
+[1.1.0]: https://github.com/brayandiazc/gitmessage-template-en/compare/v1.0.0...v1.1.0
 [1.0.0]: https://github.com/brayandiazc/gitmessage-template-en/releases/tag/v1.0.0
 -->
