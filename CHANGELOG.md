@@ -7,6 +7,22 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Fixed
+
+- **The README cloned `template-gitmessage`**, the repository's old name.
+- **The subject is lowercase.** The tip to capitalize it contradicted its own examples
+  (`feat: add…`).
+
+### Changed
+
+- **Breaking changes explained** (`feat!:` and `BREAKING CHANGE:`), in the README and
+  in `.gitmessage`, which also gains the optional scope.
+
+### Removed
+
+- **The `wip` and `hack` types.** They are not Conventional Commits types and leave
+  half-finished commits in the history.
+
 ### Added
 
 - Documentation structure adopted from `project-starter-template-en`:

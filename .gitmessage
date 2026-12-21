@@ -1,7 +1,8 @@
 # Title (max. 50 characters)
-# Summarize the changes concisely using the imperative mood.
-# Format: <type>: <subject>
-# Example: fix: fix login issue
+# Summarize the change in the imperative mood, in lowercase.
+# Format: <type>(<optional scope>): <subject>
+# Example: fix(login): fix the sign-in error
+# If it breaks compatibility, add "!" after the type: feat!: remove API v1
 
 # Message Body (max. 72 characters per line)
 # Explain *what* was changed and *why* (not how).
@@ -9,36 +10,36 @@
 
 # Example:
 #
-# Fix issue in the user login flow
-# by adjusting the authentication logic. The previous method
-# did not comply with the new security requirements.
+# The previous authentication method did not comply with the new
+# security requirements, and some users could not sign in.
 #
 # - Use bullet points to list changes
-# - Prefer "-" or "*", followed by a space
+# - Prefer "-" followed by a space
 # - Leave a blank line between idea groups
 
 # Related issue (optional)
 # Closes #123
+
+# Breaking change (optional, together with the "!" in the title)
+# BREAKING CHANGE: the /api/v1 endpoint is gone; use /api/v2
 
 # Special Note (optional)
 # Example:
 # - Run `rake db:migrate`
 # - Check token in environment variables
 
-# Co-authorship (optional)
-# Co-authored-by: Full Name <email@example.com>
+# Co-authorship (optional). GitHub only recognizes this exact form.
+# Co-authored-by: Full Name <username@users.noreply.github.com>
 
-# Recommended title types:
-# feat: New feature
-# fix: Bug fix
-# refactor: Code refactoring
-# style: Formatting changes without affecting logic
-# docs: Documentation updates
-# test: Add or improve tests
-# chore: General maintenance or auxiliary tasks
-# perf: Performance improvement
-# ci: Continuous integration configuration
-# build: Build process or dependency changes
-# revert: Revert a previous commit
-# wip: Work in progress
-# hack: Temporary workaround; avoid if possible
+# Title types:
+# feat: new feature
+# fix: bug fix
+# refactor: restructure code without changing behavior
+# style: formatting, no logic changes
+# docs: documentation
+# test: add or improve tests
+# chore: general maintenance or auxiliary tasks
+# perf: performance improvement
+# ci: continuous integration configuration
+# build: build process or dependencies
+# revert: revert a previous commit
