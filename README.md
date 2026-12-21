@@ -6,7 +6,7 @@ This repository contains a Git commit message template designed to help standard
 
 1. Separate the title from the description with a blank line.
 2. The title should not exceed 50 characters.
-3. Capitalize the first word of the title.
+3. Write the subject in lowercase, after the type (`feat: add…`).
 4. Do not end the title with a period.
 5. Use the imperative mood in the title line.
 6. The description should not exceed 72 characters per line.
@@ -25,8 +25,10 @@ This repository contains a Git commit message template designed to help standard
 - **ci**: Changes to CI configuration files and scripts (e.g., GitHub Actions, CircleCI)
 - **build**: Changes that affect the build system or external dependencies (e.g., gulp, broccoli, npm)
 - **revert**: Reverts a previous commit
-- **wip**: Work in progress; for intermediate commits to keep patches reasonably sized
-- **hack**: Temporary workaround to move forward; avoid if possible
+
+Don't use `wip` or `hack`: they are not Conventional Commits types, and they leave
+half-finished commits in the history. If you need to save unfinished work, do it on
+your branch and rewrite it before merging.
 
 ## Commit Structure
 
@@ -53,6 +55,18 @@ was not compatible with new security requirements.
 
 This fix ensures users can log in
 without errors and improves overall application security.
+```
+
+### Breaking Changes
+
+- **Purpose**: Signal that the change breaks something for its users. In Conventional Commits, this is what bumps the major version.
+- **Format**: `!` after the type in the title, and a `BREAKING CHANGE:` line in the footer explaining what breaks and what to do.
+- **Example**:
+
+```bash
+feat!: remove API v1
+
+BREAKING CHANGE: the /api/v1 endpoint is gone; use /api/v2
 ```
 
 ### Footer (Optional)
@@ -113,13 +127,13 @@ Co-authored-by: Jane Doe <jane.doe@example.com>
 1. Clone the Repository: Clone this repository to your local machine.
 
 ```bash
-git clone git@github.com:brayandiazc/template-gitmessage.git
+git clone https://github.com/brayandiazc/gitmessage-template-en.git
 ```
 
 2. Navigate to the Root Directory: Move to the directory where you cloned the repository.
 
 ```bash
-cd template-gitmessage
+cd gitmessage-template-en
 ```
 
 3. Copy the Template File: Copy the .gitmessage file to your home directory.
